@@ -1,0 +1,109 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    line-height: 1.5;
+}
+
+nav {
+    background: #007acc;
+    color: #fff;
+    padding: 10px;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    max-width: 1000px; /* or 1200px if you want even wider */
+    margin: 20px auto; /* adds spacing and centers it */
+}
+
+
+
+.btn {
+    display: inline-block;
+    background: #007acc;
+    color: #fff;
+    padding: 7px 13px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background: #555;
+}
+
+input,
+select {
+    padding: 8px;
+    font-size: 14px;
+    width: 60%;
+    margin: 5px 0;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+.error {
+    color: #c00;
+}
+
+/* stronger grid lines for data tables */
+.data-table th,
+.data-table td {
+    border: 1.5px solid #007acc; /* black lines */
+}
+.data-table th:nth-child(2),
+.data-table td:nth-child(2) {
+  text-align: right;
+}
+.alert {
+    background-color: #ffdcdc !important;
+    font-weight: bold;
+}
+.alert-badge {
+    background-color: crimson;
+    color: white;
+    font-size: 0.75em;
+    padding: 2px 6px;
+    margin-left: 6px;
+    border-radius: 8px;
+    font-weight: bold;
+    vertical-align: middle;
+}
+#add-form {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+#add-form.show {
+    max-height: 2000px; /* Adjust as needed */
+}
+
+.btn + .btn {
+    margin-left: 10px !important;
+}
+.btn-danger {
+    background-color: crimson !important;
+    color: white !important;
+}
+
+    .btn-danger:hover {
+        background-color: darkred !important;
+    }

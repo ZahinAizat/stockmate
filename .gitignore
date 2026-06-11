@@ -1,0 +1,13 @@
+﻿.DS_Store
+Thumbs.db
+
+# Local/private config backup files
+config.local.php
+.env
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
